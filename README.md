@@ -21,7 +21,7 @@ A simple Vicinae extension that allows you to quickly control **ProtonVPN** dire
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/vicinae-protonvpn-extension.git
+git clone https://github.com/Mujtaba1i/vicinae-protonvpn-extension.git
 cd vicinae-protonvpn-extension
 npm install
 npx vici build
